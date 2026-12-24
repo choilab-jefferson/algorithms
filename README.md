@@ -10,28 +10,28 @@ Generics, recursion, Big-O, sorting, hashing, BSTs, heaps, graphs, MST, greedy, 
 > - *Historical curriculum reference: VSU CSCI 392 / 592 (Fall 2019, Spring 2020, Spring 2021)*
 
 
-### Module 1 — Analysis & Recursion
+### Module 1: Analysis & Recursion
 
 | Chapter | What you learn |
 |---|---|
 | [Foundations & Generics](Chapter01_Foundations_and_Generics.ipynb) | ADTs, `Generic[T]`, custom iterators |
 | [Recursion & Big-O](Chapter02_Recursion_and_Complexity.ipynb) | Memoization, asymptotic growth plots |
 
-### Module 2 — Linear & Associative Structures
+### Module 2: Linear & Associative Structures
 
 | Chapter | What you learn |
 |---|---|
 | [Linear Data Structures](Chapter03_Linear_Data_Structures.ipynb) | Singly linked list, bracket stack, FIFO `deque` |
 | [Hash Tables, BST & Heaps](Chapter05_HashTables_BST_Heaps.ipynb) | Separate chaining, BST in-order, `heapq` |
 
-### Module 3 — Sorting & Design Paradigms
+### Module 3: Sorting & Design Paradigms
 
 | Chapter | What you learn |
 |---|---|
 | [Searching & Sorting](Chapter04_Searching_and_Sorting.ipynb) | Binary search, Merge Sort, Quick Sort timing |
 | [Greedy & Divide and Conquer](Chapter08_Greedy_and_Divide_Conquer.ipynb) | Activity selection, coin counterexample, max subarray |
 
-### Module 4 — Graphs & Complexity Classes
+### Module 4: Graphs & Complexity Classes
 
 | Chapter | What you learn |
 |---|---|
