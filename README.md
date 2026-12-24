@@ -18,6 +18,7 @@ A hands-on, notebook-based open course covering generics, iterators, recursion, 
 | [4. Searching & Sorting](Chapter04_Searching_and_Sorting.ipynb) | Binary search, Merge Sort, Quick Sort, timing |
 | [5. Hash Tables, BST & Heaps](Chapter05_HashTables_BST_Heaps.ipynb) | Separate chaining, BST in-order, min-heap priority queue |
 | [6. Graphs & Shortest Paths](Chapter06_Graphs_and_Shortest_Paths.ipynb) | BFS, DFS, Dijkstra's algorithm, weighted graph plot |
+| [7. Greedy, Divide & Conquer & P vs NP](Chapter07_Greedy_DC_and_Complexity_Classes.ipynb) | Activity selection, max subarray D&C, exact TSP vs heuristic |
 
 ## Running the notebooks
 
@@ -31,6 +32,7 @@ A hands-on, notebook-based open course covering generics, iterators, recursion, 
 | 4. Searching & Sorting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/algorithms/blob/main/Chapter04_Searching_and_Sorting.ipynb) |
 | 5. Hash Tables, BST & Heaps | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/algorithms/blob/main/Chapter05_HashTables_BST_Heaps.ipynb) |
 | 6. Graphs & Shortest Paths | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/algorithms/blob/main/Chapter06_Graphs_and_Shortest_Paths.ipynb) |
+| 7. Greedy, Divide & Conquer & P vs NP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/algorithms/blob/main/Chapter07_Greedy_DC_and_Complexity_Classes.ipynb) |
 
 Local execution is also supported:
 
