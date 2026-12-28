@@ -6,7 +6,6 @@ Generics, recursion, Big-O, sorting, hashing, BSTs, heaps, graphs, MST, greedy, 
 
 > **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/algorithms/#lecture-notes](https://qradiomics.com/courses/algorithms/#lecture-notes)
-> - *Historical curriculum reference: VSU CSCI 392 / 592 (Fall 2019, Spring 2020, Spring 2021)*
 
 
 ### Module 1: Analysis & Recursion
